@@ -1,0 +1,18 @@
+{
+  "appId": "id.web.apkandroid.solusimesinpompaairshimizu",
+  "appName": "Solusi Mesin Pompa Air Shimizu",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "launchAutoHide": true,
+      "backgroundColor": "#ffffff",
+      "androidSplashResourceName": "splash",
+      "showSpinner": false
+    }
+  }
+}
